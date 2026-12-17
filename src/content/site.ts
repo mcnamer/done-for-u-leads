@@ -17,12 +17,34 @@ export const contact = {
   email: 'jody@doneforuleads.com',
   phone: '+1 (206) 910-6880',
   phoneHref: 'tel:+12069106880',
-  city: 'Port Orchard',
+  mailing: 'PO Box 282',
+  city: 'Gig Harbor',
+  postalCode: '98335',
   region: 'WA',
   regionName: 'Washington',
   country: 'US',
   serviceArea: ['United States', 'Canada'],
   hours: 'Monday – Saturday, 8am – 6pm PT',
+} as const;
+
+/** Jody's license details, used in structured data. */
+export const licenses = {
+  broker: {
+    name: 'Washington Real Estate Broker',
+    number: '22035618',
+    issuer: 'Washington State Department of Licensing',
+  },
+  brokerage: { name: 'Real Broker, LLC', dba: 'The Real Brokerage', firmLicense: '21488' },
+  mlo: {
+    name: 'Mortgage Loan Originator',
+    nmls: '1781903',
+    url: 'https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/1781903',
+  },
+  lender: {
+    name: 'One Real Mortgage Corp.',
+    nmls: '198414',
+    url: 'https://www.nmlsconsumeraccess.org/EntityDetails.aspx/COMPANY/198414',
+  },
 } as const;
 
 export const socials = [

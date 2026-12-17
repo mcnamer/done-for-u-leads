@@ -39,8 +39,8 @@ export default function ContactPage() {
     },
     {
       icon: MapPin,
-      label: 'Based in',
-      value: `${contact.city}, ${contact.regionName}`,
+      label: 'Mailing address',
+      value: `${contact.mailing}, ${contact.city}, ${contact.region} ${contact.postalCode}`,
     },
     {
       icon: CalendarCheck,

@@ -104,7 +104,7 @@ export default function PrivacyPage() {
             <section>
               <h2>Contact</h2>
               <p>
-                Jody McNamer, {contact.city}, {contact.regionName}.{' '}
+                Jody McNamer, {contact.mailing}, {contact.city}, {contact.region} {contact.postalCode}.{' '}
                 <a href={`mailto:${contact.email}`}>{contact.email}</a> ·{' '}
                 <a href={contact.phoneHref}>{contact.phone}</a>
               </p>

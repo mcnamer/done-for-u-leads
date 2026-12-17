@@ -1,9 +1,52 @@
 import { absoluteUrl } from './utils';
-import { contact, site, socials } from '@/content/site';
+import { contact, licenses, site, socials } from '@/content/site';
 import { businesses } from '@/content/businesses';
 import { faqs } from '@/content/faqs';
 
 const PERSON_ID = absoluteUrl('/#jody');
+
+/** PO Box 282 is a mailing address, not an office open to visitors. */
+const mailingAddress = {
+  '@type': 'PostalAddress',
+  postOfficeBoxNumber: contact.mailing.replace(/^PO Box\s*/i, ''),
+  addressLocality: contact.city,
+  addressRegion: contact.region,
+  postalCode: contact.postalCode,
+  addressCountry: contact.country,
+};
+
+const credentials = [
+  {
+    '@type': 'EducationalOccupationalCredential',
+    name: `${licenses.broker.name} License #${licenses.broker.number}`,
+    credentialCategory: 'license',
+    identifier: licenses.broker.number,
+    recognizedBy: { '@type': 'GovernmentOrganization', name: licenses.broker.issuer },
+  },
+  {
+    '@type': 'EducationalOccupationalCredential',
+    name: `${licenses.mlo.name}, NMLS ID ${licenses.mlo.nmls}`,
+    credentialCategory: 'license',
+    identifier: licenses.mlo.nmls,
+    url: licenses.mlo.url,
+    recognizedBy: { '@type': 'Organization', name: 'Nationwide Multistate Licensing System (NMLS)' },
+  },
+];
+
+const affiliations = [
+  {
+    '@type': 'RealEstateAgent',
+    name: licenses.brokerage.name,
+    alternateName: licenses.brokerage.dba,
+    identifier: `WA firm license #${licenses.brokerage.firmLicense}`,
+  },
+  {
+    '@type': 'FinancialService',
+    name: licenses.lender.name,
+    identifier: `NMLS ID ${licenses.lender.nmls}`,
+    url: licenses.lender.url,
+  },
+];
 
 export const personSchema = {
   '@type': 'Person',
@@ -15,13 +58,10 @@ export const personSchema = {
   email: `mailto:${contact.email}`,
   telephone: contact.phone,
   description: site.description,
-  address: {
-    '@type': 'PostalAddress',
-    addressLocality: contact.city,
-    addressRegion: contact.region,
-    addressCountry: contact.country,
-  },
+  address: mailingAddress,
   sameAs: socials.map((s) => s.href),
+  hasCredential: credentials,
+  affiliation: affiliations,
   knowsAbout: [
     'Real estate lead generation',
     'Buyer and seller lead campaigns',
@@ -48,12 +88,7 @@ export const localBusinessSchema = {
   priceRange: '$$',
   serviceType: 'Real estate lead generation',
   founder: { '@id': PERSON_ID },
-  address: {
-    '@type': 'PostalAddress',
-    addressLocality: contact.city,
-    addressRegion: contact.region,
-    addressCountry: contact.country,
-  },
+  address: mailingAddress,
   areaServed: contact.serviceArea.map((name) => ({
     '@type': 'AdministrativeArea',
     name,
