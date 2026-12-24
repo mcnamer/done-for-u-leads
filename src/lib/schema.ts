@@ -88,6 +88,14 @@ export const localBusinessSchema = {
   priceRange: '$$',
   serviceType: 'Real estate lead generation',
   founder: { '@id': PERSON_ID },
+  // The business's own profiles (structured data only; the footer still links Jody's).
+  sameAs: [
+    'https://www.instagram.com/doneforyou_leads/',
+    'https://www.facebook.com/profile.php?id=61591132034782',
+    'https://x.com/DFY_Leads',
+    'https://www.tiktok.com/@dfy_leads',
+    'https://www.pinterest.com/DoneForYouLeads/',
+  ],
   address: mailingAddress,
   areaServed: contact.serviceArea.map((name) => ({
     '@type': 'AdministrativeArea',
