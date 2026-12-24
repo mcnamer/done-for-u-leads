@@ -79,7 +79,7 @@ export default function TermsPage() {
               <h2>Third-party links</h2>
               <p>
                 This site links to other businesses in the McNamer ecosystem and to third-party
-                tools such as Motion scheduling. We are not responsible for the content,
+                tools such as Google Calendar scheduling. We are not responsible for the content,
                 availability or privacy practices of external sites.
               </p>
             </section>

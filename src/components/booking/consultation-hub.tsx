@@ -7,7 +7,7 @@ import { bookingTracks, quickCall, type BookingTrack } from '@/content/booking';
 import { Button } from '@/components/ui/button';
 
 /**
- * Two moves: pick who you are, pick the conversation, land in Motion with the
+ * Two moves: pick who you are, pick the conversation, land in Google Calendar with the
  * right link. Editorial slab styling, one lime accent.
  */
 export function ConsultationHub() {
@@ -125,7 +125,7 @@ export function ConsultationHub() {
               </ul>
 
               <p className="mt-8 border-t border-hair pt-8 text-sm text-ink-2">
-                Choosing a conversation opens Jody&rsquo;s live calendar in Motion. Pick a time that
+                Choosing a conversation opens Jody&rsquo;s live Google Calendar. Pick a time that
                 suits you — you&rsquo;ll get a confirmation straight away.
               </p>
             </motion.div>

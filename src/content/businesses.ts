@@ -15,7 +15,7 @@ export type Business = {
   hex: string;
   /** External business website (opened from the card photo + name). */
   href: string;
-  /** Motion scheduling link for this business's primary consultation. */
+  /** Google Calendar booking link for this business's primary consultation. */
   book: string;
   image: string;
   imageAlt: string;

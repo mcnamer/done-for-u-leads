@@ -39,7 +39,7 @@ export default function PrivacyPage() {
                 If you send a message through the contact form, we collect the name, email address,
                 optional phone number, topic and message you provide. If you request a free resource,
                 we collect your name and email address. If you book a consultation, the scheduling is
-                handled by Motion and is governed by Motion&rsquo;s own privacy policy.
+                handled by Google Calendar and is governed by Google Calendar&rsquo;s own privacy policy.
               </p>
               <p>
                 Like most websites, our host records standard technical information such as IP
