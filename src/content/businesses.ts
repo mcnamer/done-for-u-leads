@@ -1,3 +1,5 @@
+import { bookingLinks } from './booking-links';
+
 export type Wavelength = 'amber' | 'azure' | 'indigo' | 'violet' | 'teal';
 
 export type Business = {
@@ -44,7 +46,7 @@ export const businesses: Business[] = [
     wavelength: 'amber',
     hex: '#1F4E79',
     href: 'https://jodymcnamer.com/',
-    book: 'https://app.usemotion.com/meet/jodymcnamer/seller-consultation',
+    book: bookingLinks.seller,
     image: '/images/businesses/mcnamer-real-estate.webp',
     imageAlt: 'A stone-clad custom home at dusk with a sweeping driveway',
   },
@@ -64,7 +66,7 @@ export const businesses: Business[] = [
     wavelength: 'azure',
     hex: '#3F8FD1',
     href: 'https://onerealmortgage.com/',
-    book: 'https://app.usemotion.com/meet/jodymcnamer/loconsultingcall',
+    book: bookingLinks.loConsulting,
     image: '/images/businesses/one-real-mortgage.webp',
     imageAlt: 'A couple reviewing mortgage paperwork with their advisor',
   },
@@ -84,7 +86,7 @@ export const businesses: Business[] = [
     wavelength: 'indigo',
     hex: '#6B7BE8',
     href: 'https://www.agentbrokercoach.com/',
-    book: 'https://app.usemotion.com/meet/jodymcnamer/abcconsulting',
+    book: bookingLinks.abcConsulting,
     image: '/images/businesses/agent-broker-coach.webp',
     imageAlt: 'Jody McNamer, real estate coach, before a wall of screens',
   },
@@ -104,7 +106,7 @@ export const businesses: Business[] = [
     wavelength: 'violet',
     hex: '#A46BE8',
     href: 'https://doneforuleads.com/',
-    book: 'https://app.usemotion.com/meet/jodymcnamer/agentexploration-call',
+    book: bookingLinks.agentExploration,
     image: '/images/businesses/done-for-you-leads.webp',
     imageAlt: 'A live marketing training session for agents',
   },
@@ -124,7 +126,7 @@ export const businesses: Business[] = [
     wavelength: 'teal',
     hex: '#A46BE8',
     href: 'https://www.autismworks.com/',
-    book: 'https://app.usemotion.com/meet/jodymcnamer/autism-discussion',
+    book: bookingLinks.autismDiscussion,
     image: '/images/businesses/autismworks.webp',
     imageAlt: 'AutismWorks — Tyler McNamer speaking on transforming lives',
     imageFit: 'contain',

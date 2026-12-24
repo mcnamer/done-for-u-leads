@@ -1,3 +1,4 @@
+import { bookingLinks } from './booking-links';
 import type { Wavelength } from './businesses';
 
 export type Consultation = {
@@ -19,16 +20,13 @@ export type BookingTrack = {
   consultations: Consultation[];
 };
 
-/** Motion scheduling links. Verified against the McNamer booking sheet. */
-const MOTION = 'https://app.usemotion.com/meet/jodymcnamer';
-
 export const quickCall: Consultation = {
   id: 'strategy-30',
   title: '30-minute strategy call',
   detail:
     'Tell me your market, your price band and your goals. I’ll show you exactly which campaigns would fill your pipeline — or tell you straight if it is not the right fit.',
   minutes: 30,
-  url: `${MOTION}/30minutemeeting`,
+  url: bookingLinks.strategyMeeting,
 };
 
 export const bookingTracks: BookingTrack[] = [
@@ -44,7 +42,7 @@ export const bookingTracks: BookingTrack[] = [
         title: 'Agent exploration call',
         detail: 'What a done-for-you campaign would look like for your market and your budget.',
         minutes: 30,
-        url: `${MOTION}/agentexploration-call`,
+        url: bookingLinks.agentExploration,
       },
     ],
   },
@@ -60,7 +58,7 @@ export const bookingTracks: BookingTrack[] = [
         title: 'Loan officer consulting',
         detail: 'Lead flow and agent partnerships for loan officers.',
         minutes: 30,
-        url: `${MOTION}/loconsultingcall`,
+        url: bookingLinks.loConsulting,
       },
     ],
   },
