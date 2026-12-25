@@ -149,9 +149,37 @@ export function SiteFooter() {
       {/* Bottom bar — copyright · socials · legal */}
       <div className="border-t border-white/10">
         <div className="wrap flex flex-col items-center gap-4 py-6 text-center sm:flex-row sm:justify-between sm:text-left">
-          <p className="text-xs text-white/40">
-            © {year} {site.name}. All rights reserved. A McNamer company.
-          </p>
+          <div className="max-w-3xl space-y-1 text-xs text-white/40">
+            <p>© {year} {site.name}. All rights reserved. A McNamer company.</p>
+            <p>
+              Real estate brokerage services offered through Real Broker, LLC (The Real
+              Brokerage), WA firm license #21488. Jody McNamer, Washington Real Estate Broker,
+              License #22035618.
+            </p>
+            <p>
+              Mortgage loan services offered through One Real Mortgage Corp. Jody Allan McNamer
+              (NMLS ID 1781903) and sponsored by One Real Mortgage Corp. (NMLS ID 198414). NMLS
+              Consumer Access:{' '}
+              <a
+                href="https://www.nmlsconsumeraccess.org/EntityDetails.aspx/COMPANY/198414"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="underline hover:text-white"
+              >
+                One Real Mortgage Corp.
+              </a>{' '}
+              ·{' '}
+              <a
+                href="https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/1781903"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="underline hover:text-white"
+              >
+                Jody Allan McNamer
+              </a>
+            </p>
+            <p>Equal Housing Opportunity.</p>
+          </div>
           <ul className="flex items-center gap-4">
             {socials.map((s) => {
               const Icon = socialIcons[s.label];
