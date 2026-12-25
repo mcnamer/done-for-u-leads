@@ -106,7 +106,7 @@ export const businesses: Business[] = [
     wavelength: 'violet',
     hex: '#A46BE8',
     href: 'https://doneforuleads.com/',
-    book: bookingLinks.agentExploration,
+    book: bookingLinks.strategyMeeting,
     image: '/images/businesses/done-for-you-leads.webp',
     imageAlt: 'A live marketing training session for agents',
   },

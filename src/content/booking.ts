@@ -38,11 +38,11 @@ export const bookingTracks: BookingTrack[] = [
     hex: '#6FA1CC',
     consultations: [
       {
-        id: 'agent-exploration-leads',
-        title: 'Agent exploration call',
+        id: 'exploration-meeting-leads',
+        title: 'Exploration meeting with Jody',
         detail: 'What a done-for-you campaign would look like for your market and your budget.',
         minutes: 30,
-        url: bookingLinks.agentExploration,
+        url: bookingLinks.strategyMeeting,
       },
     ],
   },
